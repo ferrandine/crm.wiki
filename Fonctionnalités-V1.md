@@ -1,5 +1,3 @@
-# Fonctionnalités
-
 ## Couturiers
 - Valider l'inscription d'un couturier
 - Savoir si le couturier a été onboardé
